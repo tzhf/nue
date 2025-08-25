@@ -1,0 +1,17 @@
+<style>
+[data-scope="table-of-contents"][data-part="root"] {
+  @apply border-l border-surface;
+}
+[data-scope="table-of-contents"][data-part="item"] {
+  @apply -ml-px py-1 border-l border-transparent hover:border-l-primary/30 hover:font-bold;
+}
+[data-scope="table-of-contents"][data-part="item"][data-depth="2"] {
+  @apply pl-3;
+}
+[data-scope="table-of-contents"][data-part="item"][data-depth="3"] {
+  @apply pl-6;
+}
+[data-scope="table-of-contents"][data-part="item"][data-state="active"] {
+  @apply border-l-primary font-bold;
+}
+</style>

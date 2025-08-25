@@ -1,0 +1,3 @@
+ <template>
+ <CodeHighlighter :code="code" lang="vue" theme="andromeeda" />
+ </template>

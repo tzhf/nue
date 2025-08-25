@@ -1,0 +1,11 @@
+<script setup lang="ts">
+const links = ref<TocLink[]>([])
+</script>
+
+<template>
+<TableOfContents :links>
+  <template #default="{ link }">
+    <a :href="link.id">{{ link.text }}</a>
+  </template>
+</TableOfContents>
+</template>

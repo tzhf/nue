@@ -1,0 +1,7 @@
+<template>
+<TableOfContents>
+  <template #default="{ link }">
+    <a :href="link.id">{{ link.text }}</a>
+  </template>
+</TableOfContents>
+</template>

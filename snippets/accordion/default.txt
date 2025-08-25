@@ -1,0 +1,15 @@
+<template>
+<Accordion>
+  <AccordionItem v-for="(item, index) in items" :key="index">
+    <AccordionItemTrigger>
+      {{ item.label }}
+      <AccordionItemIndicator>
+        <Icon name="lucide:chevron-down" />
+      </AccordionItemIndicator>
+    </AccordionItemTrigger>
+    <AccordionItemContent>
+      {{ item.content }}
+    </AccordionItemContent>
+  </AccordionItem>
+</Accordion>
+</template>

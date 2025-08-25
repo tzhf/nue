@@ -1,0 +1,7 @@
+<template>
+<Clipboard v-slot="{ copy, copied }" :source="text">
+  <button @click="copy">
+    {{ copied ? 'Copied' : 'Copy' }}
+  </Button>
+</Clipboard>
+</<template>

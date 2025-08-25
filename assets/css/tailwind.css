@@ -1,0 +1,99 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+@custom-variant dark (&:where(.dark-mode, .dark-mode *));
+
+@theme {
+  --topbar-height: 48px;
+
+  --font-outfit: "Outfit", "sans-serif";
+
+  --color-background: hsl(0, 100%, 97%);
+  --color-text: hsl(0, 0%, 10%);
+
+  --color-primary-dark: hsl(11, 59%, 70%);
+  --color-primary: hsl(11, 87%, 75%);
+  --color-primary-light: hsl(11, 100%, 80%);
+
+  --color-surface-dark: hsl(0, 0%, 90%);
+  --color-surface: hsl(0, 0%, 92%);
+  --color-surface-light: hsl(0, 0%, 94%);
+}
+
+.dark-mode {
+  --color-background: hsl(0, 0%, 10%);
+  --color-text: hsl(0, 100%, 97%);
+
+  --color-primary-dark: hsl(11, 59%, 80%);
+  --color-primary: hsl(11, 87%, 85%);
+  --color-primary-light: hsl(11, 100%, 90%);
+
+  --color-surface-dark: hsl(0, 0%, 22%);
+  --color-surface: hsl(0, 0%, 24%);
+  --color-surface-light: hsl(0, 0%, 26%);
+}
+
+@layer base {
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-surface-dark;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-400;
+    border-radius: 5px;
+  }
+
+  body {
+    @apply font-outfit bg-background text-text;
+  }
+
+  h1 {
+    @apply text-5xl font-extrabold mb-6;
+  }
+  h2 {
+    @apply text-3xl font-semibold mb-2;
+  }
+  h3 {
+    @apply text-xl mb-1;
+  }
+
+  main h2,
+  main h3,
+  main h4 {
+    @apply scroll-mt-[calc(var(--topbar-height)+10px)];
+  }
+
+  pre {
+    background: transparent !important;
+  }
+
+  hr {
+    @apply border-surface-dark mx-2;
+  }
+
+  /* Buttons do not have cursor-pointer in tailwind v4 */
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  table {
+    @apply min-w-full text-sm  rounded-md overflow-hidden bg-surface-dark/20;
+  }
+  thead {
+    @apply bg-surface-dark/50 text-left;
+  }
+  tbody {
+    @apply divide-y divide-surface-dark;
+  }
+  th,
+  td {
+    @apply px-4 py-2;
+  }
+
+  p.prose {
+    @apply my-2 text-justify text-neutral-500;
+  }
+}

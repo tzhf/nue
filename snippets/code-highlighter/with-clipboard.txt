@@ -1,0 +1,13 @@
+<template>
+ <CodeHighlighter :code="code" lang="vue" class="relative p-4 bg-black">
+  <Clipboard v-slot="{ copy, copied }" :source="code">
+    <button
+      class="absolute top-2 right-2 inline-flex p-1 bg-neutral-700 text-white rounded-sm"
+      @click="copy"
+    >
+      <Icon v-if="copied" name="lucide:clipboard-check" />
+      <Icon v-else name="lucide:clipboard" />
+    </button>
+  </Clipboard>
+</CodeHighlighter>
+</template>

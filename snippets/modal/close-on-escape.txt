@@ -1,0 +1,7 @@
+<template>
+<Teleport to="body">
+  <Modal v-model:is-open="open" close-on-escape>
+    ...
+  </Modal>
+</Teleport>
+</template>

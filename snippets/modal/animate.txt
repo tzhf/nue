@@ -1,0 +1,61 @@
+<style scoped>
+.modal-backdrop {
+  @apply fixed inset-0 flex justify-center items-center bg-black/50 backdrop-blur z-10;
+}
+
+.modal-content {
+  @apply p-4 max-w-2xl bg-neutral-800 rounded-md;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+[data-scope='modal'][data-part='backdrop'][data-state='open'] {
+  animation: fadeIn 200ms;
+}
+[data-scope='modal'][data-part='backdrop'][data-state='closed'] {
+  animation: fadeOut 200ms forwards;
+}
+
+@keyframes bounce-in {
+  0% {
+    transform: scale(0);
+  }
+  50% {
+    transform: scale(1.25);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes bounce-out {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.25);
+  }
+  100% {
+    transform: scale(0);
+  }
+}
+[data-scope='modal'][data-part='content'][data-state='open'] {
+  animation: bounce-in 250ms;
+}
+[data-scope='modal'][data-part='content'][data-state='closed'] {
+  animation: bounce-out 250ms;
+}
+</style>
