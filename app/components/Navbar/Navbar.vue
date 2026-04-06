@@ -20,7 +20,7 @@ onKeyStroke('Escape', (e) => {
 
 <template>
   <nav
-    class="sticky top-0 h-[var(--topbar-height)] flex items-center bg-background/80 backdrop-blur text-sm px-2 select-none z-2"
+    class="sticky top-0 h-(--topbar-height) flex items-center bg-background/80 backdrop-blur text-sm px-2 select-none z-2"
     role="navigation"
   >
     <NavbarLogo />
@@ -28,7 +28,7 @@ onKeyStroke('Escape', (e) => {
     <!-- Desktop Menu -->
     <ul class="hidden md:flex space-x-1 w-full" role="menu">
       <div class="flex items-center space-x-1 ml-auto">
-        <NuxtLink to="https://github.com/tzhf" target="_blank">
+        <NuxtLink to="https://github.com/tzhf/nue" target="_blank">
           <Button squared size="sm">
             <Icon name="lucide:github" />
           </Button>
@@ -38,18 +38,18 @@ onKeyStroke('Escape', (e) => {
     </ul>
 
     <!-- Mobile Menu Button -->
-    <button
+    <Button
       class="md:hidden ml-auto flex p-1 hover:bg-surface rounded-md transition-colors"
       @click="isMobileNavbarOpen = !isMobileNavbarOpen"
     >
       <Icon :name="isMobileNavbarOpen ? 'lucide:x' : 'lucide:menu'" />
-    </button>
+    </Button>
 
     <!-- Mobile Menu -->
     <Transition name="slide">
       <div
         v-if="isMobileNavbarOpen"
-        class="md:hidden absolute left-0 top-[var(--topbar-height)] h-[calc(100vh-var(--topbar-height))] min-w-56 max-w-78 px-4 py-2 space-y-1 bg-background/80 backdrop-blur"
+        class="md:hidden absolute left-0 top-(--topbar-height) h-[calc(100vh-var(--topbar-height))] min-w-56 max-w-78 px-4 py-2 space-y-1 bg-background/80 backdrop-blur"
       >
         <Menu />
         <div class="flex justify-end"><NavbarColorButton /></div>

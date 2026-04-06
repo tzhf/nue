@@ -1,13 +1,13 @@
 <script setup lang="ts"></script>
 
 <template>
-  <div class="min-h-screen max-w-[90rem] mx-auto">
+  <div class="min-h-screen max-w-360 mx-auto">
     <Navbar />
 
     <div class="flex">
       <!-- Left side bar -->
       <aside
-        class="hidden md:block sticky top-[var(--topbar-height)] h-[calc(100vh-var(--topbar-height))] min-w-48 max-w-56 overflow-auto overscroll-contain border-r border-surface text-sm px-4 py-2"
+        class="hidden md:block sticky top-(--topbar-height) h-[calc(100vh-var(--topbar-height))] min-w-48 max-w-56 overflow-auto overscroll-contain border-r border-surface text-sm px-4 py-2"
       >
         <Menu />
       </aside>
@@ -19,7 +19,7 @@
 
       <!-- Right side bar -->
       <aside
-        class="hidden xl:block sticky top-[var(--topbar-height)] h-[calc(100vh-var(--topbar-height))] min-w-48 max-w-56 overflow-auto overscroll-contain text-sm py-2"
+        class="hidden xl:block sticky top-(--topbar-height) h-[calc(100vh-var(--topbar-height))] min-w-48 max-w-56 overflow-auto overscroll-contain text-sm py-2"
       >
         <div class="flex flex-col gap-2">
           <h3 class="font-bold">On this page</h3>

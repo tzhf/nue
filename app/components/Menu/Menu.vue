@@ -7,6 +7,8 @@ const navigation: MenuItem[] = [
     path: '',
     children: [
       { title: 'Accordion', path: '/components/accordion' },
+      { title: 'Button', path: '/components/button' },
+      { title: 'Badge', path: '/components/badge' },
       { title: 'Code Highlighter', path: '/components/code-highlighter' },
       { title: 'Collapsible', path: '/components/collapsible' },
       { title: 'Clipboard', path: '/components/clipboard' },

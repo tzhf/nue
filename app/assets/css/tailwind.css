@@ -1,12 +1,10 @@
-@import "tailwindcss";
-@import "./fonts.css";
-
-@custom-variant dark (&:where(.dark-mode, .dark-mode *));
+@import 'tailwindcss';
+@import './fonts.css';
 
 @theme {
   --topbar-height: 48px;
 
-  --font-outfit: "Outfit", "sans-serif";
+  --font-outfit: 'Outfit', 'sans-serif';
 
   --color-background: hsl(0, 100%, 97%);
   --color-text: hsl(0, 0%, 10%);
@@ -20,7 +18,7 @@
   --color-surface-light: hsl(0, 0%, 94%);
 }
 
-.dark-mode {
+.dark {
   --color-background: hsl(0, 0%, 10%);
   --color-text: hsl(0, 100%, 97%);
 
@@ -75,7 +73,7 @@
 
   /* Buttons do not have cursor-pointer in tailwind v4 */
   button:not(:disabled),
-  [role="button"]:not(:disabled) {
+  [role='button']:not(:disabled) {
     cursor: pointer;
   }
 
